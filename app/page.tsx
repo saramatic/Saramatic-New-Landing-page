@@ -8,7 +8,7 @@ export default function HomePage() {
         <header className="mb-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Image
-              src="/logo.png"
+              src="/Logo.png"
               alt="Saramatic logo"
               width={40}
               height={40}
@@ -131,7 +131,7 @@ export default function HomePage() {
 
         {/* THE SARAMATIC WAY + LIGHT/SHADOW DEFINITIONS */}
         <section className="mt-16 lg:mt-20">
-          <div className="rounded-3xl bg-white/80 border border-[#F3E7E7] shadow-sm px-6 py-8 sm:px-10 sm:py-10">
+          <div className="rounded-[2rem] bg-gradient-to-b from-[#F9EFF2] via-[#F7C9C9] to-[#F3E7E7] shadow-sm px-6 py-8 sm:px-10 sm:py-10">
             <h2 className="text-xl sm:text-2xl font-semibold text-[#0B4F6C] mb-3">
               The Saramatic Way
             </h2>
